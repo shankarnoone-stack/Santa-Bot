@@ -1,5 +1,5 @@
 # Santa Bot
-This is a festive version of a slack bot that was created for Hack CLub Adevnt. It features santa spreading holiday cheer and his wishlist.
+This is a festive version of a slack bot that was created for Hack Club Advent. It features santa spreading holiday cheer and his wishlist.
 
 " /wishlist (and an item of your choice)" makes santa say that he will add that item to his wishlist.
 Saying different key words relating to santa in the channel, such as cookies, milk, christmas tree, and elves, will get you a message saying that santa approves.
